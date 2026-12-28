@@ -49,12 +49,12 @@ function getBlockText(block: EditableArticleBlock) {
 
             return [
                 block.title,
-                ...(block.content?.length ? contentText ?? [] : [htmlToText(block.bodyHtml)]),
+                ...(block.content?.length ? contentText ?? [] : [optionalHtmlToText(block.bodyHtml)]),
                 ...legacyMedia,
             ].filter(Boolean).join(" ");
         }
         case "spoiler":
-            return [block.summary, htmlToText(block.bodyHtml)].join(" ");
+            return "";
         case "noteEmbed":
             return "";
         case "quiz":

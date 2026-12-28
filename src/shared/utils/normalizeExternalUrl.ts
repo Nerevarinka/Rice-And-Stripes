@@ -36,9 +36,19 @@ export function normalizeBlockExternalUrls(blocks: EditableArticleBlock[]) {
         }
 
         if (block.type === "message") {
+            // Если есть новый формат content, принудительно избавляемся от legacy-полей
+            if (block.content) {
+                const { bodyHtml, media, videos, ...cleanBlock } = block;
+                return {
+                    ...cleanBlock,
+                    content: block.content.map(item => item.type === "richText" ? item : normalizeMediaSource(item)),
+                };
+            }
+
+            // Если content нет, значит это старый блок, обрабатываем как раньше
             return {
                 ...block,
-                content: block.content?.map(item => item.type === "richText" ? item : normalizeMediaSource(item)),
+                content: undefined,
                 media: block.media?.map(normalizeMediaSource),
                 videos: block.videos?.map(video => ({ ...video, source: normalizeExternalUrl(video.source) })),
             };

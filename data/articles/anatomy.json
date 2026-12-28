@@ -319,7 +319,6 @@
       "type": "message",
       "variant": "info",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -346,7 +345,6 @@
       "type": "message",
       "variant": "success",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -817,7 +815,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [

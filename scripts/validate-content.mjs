@@ -70,6 +70,14 @@ async function validateFile(directory, fileName) {
         }
         if (!Array.isArray(value.blocks)) report(errors, relativeFile, "blocks должен быть массивом");
         if (Object.hasOwn(value, "html")) report(errors, relativeFile, "корневое поле html устарело; содержимое должно храниться только в blocks");
+
+        if (Array.isArray(value.blocks)) {
+            for (const block of value.blocks) {
+                if (block.type === "message" && block.content && block.bodyHtml !== undefined) {
+                    report(errors, relativeFile, `в блоке message (id: ${block.id}) заполнены и content, и устаревшее поле bodyHtml`);
+                }
+            }
+        }
     }
 
     if (typeof value.slug === "string") {

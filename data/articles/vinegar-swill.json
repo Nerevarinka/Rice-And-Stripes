@@ -45,7 +45,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -66,7 +65,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -87,7 +85,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -124,7 +121,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -161,7 +157,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -182,7 +177,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -203,7 +197,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -235,7 +228,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -256,7 +248,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -277,7 +268,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -298,7 +288,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -330,7 +319,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -367,7 +355,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -404,7 +391,6 @@
       "type": "message",
       "variant": "warning",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
