@@ -41,7 +41,6 @@
       "type": "message",
       "variant": "info",
       "title": "Три кита зерновой диеты",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -68,7 +67,6 @@
       "type": "message",
       "variant": "link",
       "title": "Мысли автора",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -194,7 +192,6 @@
       "type": "message",
       "variant": "success",
       "title": "Хлорка в пищу?!",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -215,7 +212,6 @@
       "type": "message",
       "variant": "link",
       "title": "Заметка автора",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -281,7 +277,6 @@
       "type": "message",
       "variant": "info",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -321,7 +316,6 @@
       "type": "message",
       "variant": "link",
       "title": "Размышления автора",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -337,7 +331,6 @@
       "type": "message",
       "variant": "dark",
       "title": "Главные выводы главы",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -547,7 +540,6 @@
       "type": "message",
       "variant": "link",
       "title": "Как делает автор",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -624,7 +616,6 @@
       "type": "message",
       "variant": "success",
       "title": "Слово о фитиновой кислоте",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -667,7 +658,6 @@
       "type": "message",
       "variant": "success",
       "title": "Вариации",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -694,7 +684,6 @@
       "type": "message",
       "variant": "info",
       "title": "Белок и почки",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -715,7 +704,6 @@
       "type": "message",
       "variant": "link",
       "title": "Размышления автора",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -753,7 +741,6 @@
       "type": "message",
       "variant": "link",
       "title": "Размышления автора",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -769,7 +756,6 @@
       "type": "message",
       "variant": "dark",
       "title": "Главные выводы главы",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [

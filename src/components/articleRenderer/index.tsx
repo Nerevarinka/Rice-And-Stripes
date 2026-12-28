@@ -127,8 +127,8 @@ function cleanHtml(html: string) {
         allowedAttributes: {
             a: ["href", "target", "rel"],
             span: ["data-display-heading"],
-            td: ["data-text-align"],
-            th: ["data-text-align"],
+            td: ["data-text-align", "colspan", "rowspan"],
+            th: ["data-text-align", "colspan", "rowspan"],
             "*": ["class", "id"],
         },
         allowedSchemes: ["http", "https", "mailto", "tel"],

@@ -1,0 +1,474 @@
+{
+  "schemaVersion": 2,
+  "id": "bird-and-light-part-one-migration",
+  "slug": "bird-and-light-part-one",
+  "title": "Птица и свет (Ч.1): УФ и зрение птиц",
+  "description": "Введение. Теория: какой бывает свет, как устроено зрение птиц, биологическая активность и опасность УФ",
+  "coverUrl": "/uploads/articles/bird-and-light-part-one/cover.webp",
+  "publishDate": "2026-12-21T09:00:00.000Z",
+  "updatedAt": "2026-12-27T20:20:59.258Z",
+  "status": "published",
+  "blocks": [
+    {
+      "id": "light-intro",
+      "type": "richText",
+      "html": "<p>Когда начинаешь погружаться в эту тему, ты словно падаешь в кроличью нору... Этот цикл статей для тех, кто хочет глубоко разобрать тему освещения для птиц и все, что с этим связано: как видят птицы, зачем и в какой форме нужен витамин D и, конечно, как выбирать лампы для своих питомцев. Если вам кажется, что все сложно и запутанно, то так оно и есть. Но я постаралась разобрать все последовательно и подробно.</p><p></p><p><strong>Этот материал необязательно читать подряд и полностью</strong>. Вы можете воспринимать его как справочник, заглядывая в нужные темы в поисках ответа на свой вопрос.</p><p></p><p>Если вы интересовались, какие же нужны УФ-лампы для птиц, то могли заметить 3 основных точки зрения:</p><ul><li><p>Нужно выбирать лампы с максимальной мощностью УФ;</p></li><li><p>Можно использовать только специальные лампы для птиц (2,4% UVB);</p></li><li><p>Лампы – ерунда и маркетинг, они в содержании птиц не нужны.</p></li></ul><p>Сейчас я с уверенностью могу сказать: все они неправильные. Давайте разбираться!</p>"
+    },
+    {
+      "id": "af05073d-bb36-46ac-8c83-2c58e5e00d90",
+      "type": "message",
+      "variant": "dark",
+      "title": "",
+      "collapsible": false,
+      "defaultOpen": false,
+      "content": [
+        {
+          "id": "eb5fc427-c94e-45fe-9af4-50b797dba216",
+          "type": "richText",
+          "html": "<p><em>Автор выражает благодарность создателям сайта </em><a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"http://uvguide.co.uk\"><em>uvguide.co.uk</em></a><em>, с которого было взято много информации про характеристики ламп. </em></p>"
+        }
+      ]
+    },
+    {
+      "id": "light-cover",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/cover.webp",
+      "alt": "Жизнь птиц с УФ и без",
+      "caption": "Краткое содержание статьи. Создано на основе картины Васи Ложкина",
+      "source": "",
+      "size": "big",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "many-light-types",
+      "type": "heading",
+      "level": 3,
+      "text": "1. Каким бывает свет?"
+    },
+    {
+      "id": "light-spectrum-intro",
+      "type": "richText",
+      "html": "<p>Чтобы лучше понять, как работает освещение и почему оно так важно для живых существ, стоит ненадолго вспомнить курс школьной физики. Не волнуйтесь, мы остановимся только на самом главном.</p><p></p><p>Нам привычно думать, что свет - это то, что мы видим. На самом деле, наши глаза воспринимают лишь узкую полосу в огромном диапазоне электромагнитных волн, испускаемых Солнцем - видимый свет. Помимо него, Солнце испускает и невидимые лучи - инфракрасные (тепло), ультрафиолетовые (УФ), а также радио, рентгеновские и гамма-лучи. Но до поверхности Земли доходит далеко не все. Атмосфера играет роль мощного фильтра, особенно в отношении ультрафиолета.</p><p></p><p>Вот полный спектр электромагнитных излучений:</p>"
+    },
+    {
+      "id": "light-image-1",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/1.webp",
+      "alt": "Полный спектр волн",
+      "caption": "Полный спектр волн",
+      "source": "https://en.wikipedia.org/wiki/Electromagnetic_spectrum",
+      "size": "big",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-spectrum-focus",
+      "type": "richText",
+      "html": "<p>В рамках статьи нас будет интересовать видимый свет и ультрафиолет. Остановимся подробнее на последнем.</p>"
+    },
+    {
+      "id": "what-is-ultraviolet",
+      "type": "heading",
+      "level": 4,
+      "text": "Что такое ультрафиолет?"
+    },
+    {
+      "id": "light-uv-definition",
+      "type": "richText",
+      "html": "<p><strong>Ультрафиолетовое излучение (УФ, UV)</strong> - это коротковолновая часть спектра с длинами волн менее 400 нанометров (нм).</p>"
+    },
+    {
+      "id": "light-image-13",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/13.webp",
+      "alt": "Спектр волн с длинами",
+      "caption": "Длинноволновый свет – в сторону красного, коротковолновый – в сторону УФ. Посередине радугой - видимый нам свет.",
+      "source": "https://www.hepacart.com/blog/far-uv-vs.-near-uv",
+      "size": "big",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-uv-table",
+      "type": "richText",
+      "html": "<p>УФ принято делить на три основные категории [1]:</p><table style=\"min-width: 75px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\"><p>Тип</p></th><th colspan=\"1\" rowspan=\"1\"><p>Диапазон длин волн</p></th><th colspan=\"1\" rowspan=\"1\"><p>Поглощение атмосферой</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>UVA</p></td><td colspan=\"1\" rowspan=\"1\"><p>315-400 нм</p></td><td colspan=\"1\" rowspan=\"1\"><p>Почти полностью проходит через озоновый слой</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>UVB</p></td><td colspan=\"1\" rowspan=\"1\"><p>280-315 нм</p></td><td colspan=\"1\" rowspan=\"1\"><p>Большая часть поглощается озоновым слоем, меньшая – доходит до поверхности Земли</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>UVC</p></td><td colspan=\"1\" rowspan=\"1\"><p>100-280 нм</p></td><td colspan=\"1\" rowspan=\"1\"><p>Полностью поглощается атмосферой и не достигает поверхности</p></td></tr></tbody></table><p>Схематичное изображение проницаемости разных типов УФ через атмосферу:</p>"
+    },
+    {
+      "id": "light-image-2",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/2.webp",
+      "alt": "Поглощение атмосферой УФ",
+      "caption": "",
+      "source": "https://uv-radiation.weebly.com/uv-radiation.html",
+      "size": "small",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-vacuum-uv",
+      "type": "richText",
+      "html": "<p>Существуют и более короткие волны - так называемое &quot;вакуумное УФ&quot; (ниже 100 нм), но в условиях Земли оно не имеет значения: оно не проходит сквозь атмосферу и не используется в естественных или бытовых условиях. Поэтому его мы рассматривать не будем.</p>"
+    },
+    {
+      "id": "uv-biological-activity",
+      "type": "heading",
+      "level": 4,
+      "text": "Биологическая активность и опасность УФ"
+    },
+    {
+      "id": "light-uvb-activity",
+      "type": "richText",
+      "html": "<p>Интересно, что <strong>диапазон UVB - самый узкий, всего около 35 нм, но при этом именно он оказывает наиболее выраженное биологическое действие</strong>: стимулирует выработку витамина D и участвует в загаре (в классическом его понимании). [2] Для сравнения, UVA охватывает 85 нм - почти в два с половиной раза шире.</p>"
+    },
+    {
+      "id": "light-image-3",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/3.webp",
+      "alt": "Проникновение УФ в слои кожи",
+      "caption": "Хотя UVC не проникает глубоко в кожу (воздействие ограничивается в основном роговым слоем – мертвыми клетками) и может не вызвать на ней выраженных симптомов при кратковременном воздействии, он оказывает сильное воздействие на роговицу глаза, вызывая ее воспаление.",
+      "source": "https://ar.iiarjournals.org/content/36/3/1371",
+      "size": "medium",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-uv-danger",
+      "type": "richText",
+      "html": "<p><strong>Бактерицидные лампы излучают UVC</strong> с длиной волны (обычно) 254 нм. [3] В отличие от УФ-А и УФ-В, которые достигают более глубоких слоев кожи, излучение УФ-С с длиной волны 254 нм в основном поглощается самыми внешними слоями, но может распространяться до шиповатого слоя, проходя через роговой слой, блестящий слой и зернистый слой. Эта степень зависит от толщины кожи, которая варьируется в зависимости от человека, участка тела и возраста. Несмотря на ограниченную глубину проникновения, прямое воздействие УФ-С-излучения может привести к эритеме и другим неблагоприятным кожным реакциям, напоминающим солнечные ожоги, но с потенциально более серьезными последствиями при более высоких дозах.</p><p></p><p>В целом лишь <strong>около 5% всего ультрафиолета, испускаемого Солнцем, достигает поверхности Земли</strong>. [4] И примерно 97% из него - это UVA. Это хорошо: УФ-излучение биотоксично. Оно может повреждать ДНК уже с длины волны 330 нм, а чем короче волна, тем разрушительнее эффект.</p><p></p><p>Хотя UVA-излучение составляет большую долю УФ-излучения, достигающего поверхности Земли, UVB-излучение является более сильным, и биологические эффекты UVA и UVB существенно различаются. [5] <strong>UVB-излучение вызывает более прямое повреждение ДНК, чем UVA</strong>. Однако <strong>UVA-излучение вызывает окислительное повреждение</strong>, которое индуцирует образование активных форм кислорода (АФК), которые, в свою очередь, могут повреждать ДНК и другие клеточные компоненты, ускоряя фотостарение кожи.</p>"
+    },
+    {
+      "id": "light-tan-message",
+      "type": "message",
+      "variant": "info",
+      "title": "Два типа загара",
+      "collapsible": false,
+      "defaultOpen": false,
+      "content": [
+        {
+          "id": "light-tan-message-legacy-text",
+          "type": "richText",
+          "html": "<p>Механизмы загара кожи, вызванного UVA- и UVB-излучением, существенно различаются. [5] UVB вызывает резкое увеличение синтеза меланина, тогда как UVA усиливает видимую пигментацию кожи, но без увеличения содержания меланина.</p><ul><li><p><strong>Загар от UVB</strong> (то есть когда в коже накапливается больше меланина) даёт небольшую фотозащиту - немного снижает повреждение ДНК при следующем облучении. Но эффект небольшой, и не стоит рассчитывать на серьезную защиту.</p></li><li><p><strong>Загар от UVA</strong> (потемнение от быстрого окисления уже имеющегося в коже меланина, без синтеза нового) не дает фотозащиты вообще. Кожа выглядит загорелой, но не защищена от УФ-повреждений. То есть никакой биологической пользы, только косметический эффект.</p></li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "light-image-4",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/4.webp",
+      "alt": "Мем про УФ и ДНК",
+      "caption": "Ферменты репарации - то, что пытается починить вашу поврежденную ДНК.",
+      "source": "https://vk.com/wall-199101127_8120",
+      "size": "medium",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "uv-and-glass",
+      "type": "heading",
+      "level": 4,
+      "text": "УФ и стекло"
+    },
+    {
+      "id": "light-glass-text",
+      "type": "richText",
+      "html": "<p>Важно отметить, что<strong> оконное стекло практически полностью блокирует (не пропускает) UVB</strong>, а UVA проходит частично - примерно на 26%. [6] Специальные стекла и покрытия могут полностью блокировать весь УФ.</p>"
+    },
+    {
+      "id": "light-glasses-message",
+      "type": "message",
+      "variant": "link",
+      "title": "",
+      "bodyHtml": "<p>Аналогично работают и солнцезащитные очки. Обозначение UV380 означает, что линзы задерживают излучение с длинами волн до 380 нм, а UV400 - что блокируется весь ультрафиолет, вплоть до границы видимого света.</p>",
+      "collapsible": false,
+      "defaultOpen": false
+    },
+    {
+      "id": "light-chapter-one-summary",
+      "type": "message",
+      "variant": "dark",
+      "title": "Главные выводы",
+      "bodyHtml": "<ul><li><p>УФ находится в диапазоне 100-400 нм.</p></li><li><p>УФ может быть полезен, но его избыток опасен.</p></li><li><p>УФ легко блокируется стеклом (UVB – полностью, UVA – большая часть).</p></li></ul>",
+      "collapsible": false,
+      "defaultOpen": false
+    },
+    {
+      "id": "bird-vision",
+      "type": "heading",
+      "level": 3,
+      "text": "2. Зрение птиц"
+    },
+    {
+      "id": "light-image-5",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/5.webp",
+      "alt": "Зебрик на крыше небоскреба в ночи",
+      "caption": "&quot;Я видел такое, что вам и не снилось...&quot; (с)",
+      "source": "",
+      "size": "big",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-bird-cones",
+      "type": "richText",
+      "html": "<p>Зрение человека и птицы устроено по-разному, особенно в том, что касается восприятия цвета. За него отвечают особые светочувствительные клетки (рецепторы) сетчатки - <strong>колбочки</strong>. У людей их три типа (мы – трихроматы), а вот у птиц - четыре, и одна из них чувствительна к ультрафиолетовому спектру (а именно UVA). Это значит, что <strong>птицы видят отдельный, недоступный нашему глазу цвет</strong> с его собственными оттенками и контрастами. Они - тетрахроматы.</p>"
+    },
+    {
+      "id": "fourth-cone",
+      "type": "heading",
+      "level": 4,
+      "text": "Четвертая колбочка = новый цвет"
+    },
+    {
+      "id": "light-fourth-cone-text",
+      "type": "richText",
+      "html": "<p>На схеме ниже показано, как отличаются диапазоны чувствительности колбочек у человека и у птицы. Числа вроде 424, 530 и 565 обозначают длины волн в нанометрах, на которые каждая колбочка реагирует наиболее сильно (максимум поглощения). Наличие четвертой колбочки позволяет птице заметить различия, которые мы не увидим – так, для нее кончики лепестков цветка имеют отличный оттенок, тычинки тоже не выглядят однородными.</p>"
+    },
+    {
+      "id": "light-image-6",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/6.webp",
+      "alt": "Птица vs человек",
+      "caption": "",
+      "source": "https://photographyoftheinvisibleworld.blogspot.com/2017/09/how-to-simulate-what-birds-may-see.html",
+      "size": "big",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-evolution-message",
+      "type": "message",
+      "variant": "success",
+      "title": "Одну колбу сломал, две потерял",
+      "collapsible": false,
+      "defaultOpen": false,
+      "content": [
+        {
+          "id": "light-evolution-message-legacy-text",
+          "type": "richText",
+          "html": "<p>Заметили, что у человека два максимума поглощения (530 и 560 нм) очень близки и перекрываются? Это потому, что в ходе эволюции наш очень далекий предок утратил две колбочки (сине-голубую и зеленую) - млекопитающие вели в основном сумеречный образ жизни, и цветовое зрение оказалось невостребованным. [7] А у колбочки, воспринимавшей УФ, спектр сместился в синюю область.</p><p>Однако в дальнейшем одна из оставшихся колбочек (красная) продублировалась, и ее чувствительность сместилась в сторону зеленого. Так мы снова обрели цветовое зрение, пусть и не такое же, как прежде. Это позволило нам хорошо различать зеленые и красные оттенки.</p>"
+        }
+      ]
+    },
+    {
+      "id": "light-image-7",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/7.webp",
+      "alt": "Кожа, намазанная кремом, под УФ",
+      "caption": "Блокировка ультрафиолетового излучения солнцезащитным кремом, нанесенным в виде рисунка (правое фото сделано в УФ-лучах). Наши пернатые питомцы наверняка удивляются, видя странные пятна, которые появляются на нас перед выходом на улицу.",
+      "source": "https://ru.wikipedia.org/wiki/%D0%A3%D0%BB%D1%8C%D1%82%D1%80%D0%B0%D1%84%D0%B8%D0%BE%D0%BB%D0%B5%D1%82%D0%BE%D0%B2%D0%BE%D0%B5_%D0%B8%D0%B7%D0%BB%D1%83%D1%87%D0%B5%D0%BD%D0%B8%D0%B5",
+      "size": "medium",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-color-blindness",
+      "type": "richText",
+      "html": "<p>Может ли у птиц быть дальтонизм? Теоретически, препятствий этому нет. И, как в редчайших случаях у женщин появляется четвертая колбочка, у отдельной птицы вероятно может мутацией возникнуть пятая. Только заподозрить и проверить это затруднительно.</p>"
+    },
+    {
+      "id": "built-in-filters",
+      "type": "heading",
+      "level": 4,
+      "text": "Встроенные светофильтры"
+    },
+    {
+      "id": "light-oil-drops-intro",
+      "type": "richText",
+      "html": "<p>Помимо способности воспринимать УФ, у птиц есть еще одна уникальная особенность – <strong>жировые (масляные) капли в колбочках</strong> сетчатки глаза.</p>"
+    },
+    {
+      "id": "light-image-8",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/8.webp",
+      "alt": "Различные типы масляных капель в колбочках",
+      "caption": "Различные типы масляных капель в колбочках. Двойные колбочки – особые. Они не участвуют в цветовом зрении. Предположительно, необходимы для восприятия яркости и поляризации света. [8]",
+      "source": "https://www.wellesu.com/10.1016/j.cobeha.2019.05.003",
+      "size": "medium",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-image-9",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/9.webp",
+      "alt": "Различные типы масляных капель в колбочках",
+      "caption": "Сетчатка курицы под микроскопом: видны жировые капли разных оттенков.",
+      "source": "https://elifesciences.org/articles/15675.pdf",
+      "size": "medium",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-oil-drops-function",
+      "type": "richText",
+      "html": "<p><strong>Масляные капли содержат пигменты каротиноиды</strong> разных цветов и в разных концентрациях – желтые, красные, бесцветные (на человеческий взгляд) и просто полностью прозрачные. [9] Это та же категория пигментов, что окрашивает яркие клювики зебровых амадин в красно-оранжевый цвет.</p><p></p><p>Зачем такая сложность? Роговица, хрусталик и стекловидное тело глаза птиц пропускают все длины волн от красных до ультрафиолетовых. Но пропуская коротковолновой свет (особенно УФ), хрусталик может искажать изображение: длины волн фокусируются на разных расстояниях, и картинка становится размытой. Такое искажение называется <strong>хроматической аберрацией</strong>.</p>"
+    },
+    {
+      "id": "light-image-10",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/10.webp",
+      "alt": "Хроматическая аберрация",
+      "caption": "Хроматическая аберрация – эффект, хорошо знакомый фотографам.",
+      "source": "https://ru.wikipedia.org/wiki/%D0%A5%D1%80%D0%BE%D0%BC%D0%B0%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D0%B0%D0%B1%D0%B5%D1%80%D1%80%D0%B0%D1%86%D0%B8%D1%8F",
+      "size": "small",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-filtering-text",
+      "type": "richText",
+      "html": "<p>Здесь и демонстрируется преимущество жировых капель. <strong>Они действуют как фильтры</strong>, отсекая (путем абсорбции - поглощения) наиболее коротковолновые лучи и передавая на рецепторную часть колбочек длинноволновые. В результате размытие снижается, и заодно происходит защита от избыточного УФ.</p>"
+    },
+    {
+      "id": "light-image-11",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/11.webp",
+      "alt": "Капли-светофильтры",
+      "caption": "Капли работают как светофильтры. Например, красная масляная капля пропускает только длинные волны — усиливая восприятие красного. Прозрачные капли не препятствуют прохождению света, бесцветные отсекают УФ.",
+      "source": "https://elifesciences.org/articles/15675.pdf",
+      "size": "medium",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-image-12",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/12.webp",
+      "alt": "Фильтрующий эффект капель",
+      "caption": "Фильтрующий эффект капель. На графике видно, что со стороны коротких волн холмики чувствительности колбочек имеют более крутой склон, а со стороны длинных – более пологий. Это достигается за счет масляных капель. Источник: [7]",
+      "source": "",
+      "size": "medium",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-oil-drops-summary",
+      "type": "richText",
+      "html": "<p>Таким образом, капли уменьшают спектральное перекрытие между колбочками. Снижение перекрытия <strong>позволяет сделать восприятие цвета птицами более дискретным (\"чистым\")</strong>. Хорошая спектральная дискриминация - это способность отличать очень похожие цвета. Учитывая, что у каждого типа колбочки может быть несколько видов капель с различным содержанием пигментов, получается много комбинаций. Трудно представить, насколько тонкую настройку цветовосприятия имеют птицы.</p><p></p><p>Предполагается также, что капли могут работать как миниатюрные линзы, фокусируя свет прямо на светочувствительный участок колбочки. [10]</p><p></p><p>И опять наши млекопитающие предки все растеряли из-за сумеречного образа жизни, поэтому мы остались без капелек в колбочках. Кстати, подобное наблюдается у птиц, активных в темное время суток – в каплях снижается количество или вообще исчезают каротиноиды. [11] Это позволяет повысить чувствительность – весь тусклый свет без потерь доходит до сетчатки.</p>"
+    },
+    {
+      "id": "more-than-color",
+      "type": "heading",
+      "level": 4,
+      "text": "Не просто цвет"
+    },
+    {
+      "id": "light-wood-lamp",
+      "type": "richText",
+      "html": "<p><em>Занимательный факт.</em> Если осветить комнату <strong>лампой Вуда (лампой черного света)</strong>, которая излучает преимущественно UVA практически без видимого для человека света, то человек не сможет ничего увидеть, кроме объектов, которые способны к люминесценции (то есть они излучают свет, поглощая энергию из других источников). А вот птицы смогут ориентироваться. Для нас это аналогично тому, как включить лампу, которая светит, например, только красным.</p>"
+    },
+    {
+      "id": "light-image-14",
+      "type": "image",
+      "imageUrl": "/uploads/articles/bird-and-light-part-one/14.webp",
+      "alt": "Клюв тупика",
+      "caption": "У некоторых птиц части тела способны к люминесценции. Например, в УФ светится клюв тупика.",
+      "source": "https://www.atlasobscura.com/articles/why-birds-glow-blacklight",
+      "size": "medium",
+      "spoiler": "",
+      "expandable": true
+    },
+    {
+      "id": "light-uv-benefits",
+      "type": "richText",
+      "html": "<p><strong>Что дает птицам возможность воспринимать УФ?</strong></p><ul><li><p><em>Выбор лучшего партнера.</em> Это подтверждено в том числе на зебровых амадинах: самки предпочитают самцов, у которых оперение отражает УФ. [12] Но, справедливости ради, конкретно у зебровых амадин УФ вносит меньший вклад, чем более длинноволновый свет. Тем не менее, он важен, потому что меняет весь баланс восприятия. [13] UV-компонент оперения играет роль в выборе партнера у гульдовых амадин. [14]</p></li><li><p><em>Выбор пищи</em> (определение спелых плодов и вкусных зеленых частей растений). [15] На зебровых амадинах показано, что если освещение не содержит УФ-лучей, то меняется частота поедания разных семян. Иными словами, меняется предпочтение птиц. [16]</p></li></ul><p>Следует подчеркнуть, что <strong>для птиц важен не отдельно УФ, а его комбинация с остальными типами света</strong>. Это дает им наиболее полную визуальную информацию. Только полный спектр обеспечивает полноценное зрение.</p><p></p><p><strong>Наличие УФ в освещении влияет и на поведение животных</strong>. Одно наблюдение показало, что птицы, если есть выбор, предпочитают находиться в зоне, где присутствует УФ, и становятся более социально активными. Больше это выражено у птиц, живущих в открытой местности (то есть получающих больше солнечного излучения в природных условиях). [17]</p><p></p><p>Исследование на скворцах показало, что <strong>в среде без УФ</strong> (то есть длины волн короче 400 нм были отсечены фильтром) <strong>птицы вели себя более беспокойно</strong>, и в их крови уровень кортикостерона (гормон, ассоциированный со стрессом) был повышен. [18]</p><p></p><p>Аналогичные результаты получены на цыплятах. [19] <strong>Без УФ птенцы меньше исследуют окружение и имеют повышенный уровень кортикостерона</strong>.</p>"
+    },
+    {
+      "id": "light-species-message",
+      "type": "message",
+      "variant": "info",
+      "title": "Не все птицы видят в УФ одинаково хорошо...",
+      "collapsible": false,
+      "defaultOpen": false,
+      "content": [
+        {
+          "id": "light-species-message-legacy-text",
+          "type": "richText",
+          "html": "<p>Ученые изучили 66 видов и выяснили: <strong>глаза одних птиц пропускают УФ-свет очень хорошо, у других - хуже</strong>.</p><p></p><p>Как это измеряют? Представьте, что мы светим в глаз птицы лучом с определенной длиной волны и смотрим, сколько света пройдет через роговицу и хрусталик до сетчатки. Если через глаз проходит ровно половина света - эта длина волны и будет показателем прозрачности глаза для УФ. Чем короче эта длина волны, тем лучше птица видит в ультрафиолете.</p><p></p><p>У разных птиц этот показатель варьирует от 310 до 398 нм. [20] Как правило, работает закономерность: <strong>чем меньше птица (следовательно, и ее глаза), тем лучше ее глаз пропускает УФ</strong>. Амадины и другие мелкие воробьиные как раз в числе рекордсменов. Их глаза особенно прозрачны для УФ-лучей.</p><p></p><p>В приведенной ниже таблице я указала пороговые значения пропускания УФ для некоторых амадин и попугаев. И для сравнения – два вида птиц с минимальной (коршун) и максимальной (колибри) прозрачностью глаза из изученных.</p><table style=\"min-width: 50px;\"><colgroup><col style=\"min-width: 25px;\"><col style=\"min-width: 25px;\"></colgroup><tbody><tr><th colspan=\"1\" rowspan=\"1\" data-text-align=\"center\"><p>Вид птиц</p></th><th colspan=\"1\" rowspan=\"1\" data-text-align=\"center\"><p>Граница пропускания УФ (нм): чем ниже, тем лучше</p></th></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Гульдова амадина (Erythrura gouldiae)</p></td><td colspan=\"1\" rowspan=\"1\" data-text-align=\"center\"><p>317</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Белоголовая муния (Lonchura maja)</p></td><td colspan=\"1\" rowspan=\"1\" data-text-align=\"center\"><p>318</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Краснолобая амадина (Neochmia modesta)</p></td><td colspan=\"1\" rowspan=\"1\" data-text-align=\"center\"><p>316</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Зебровая амадина (Taeniopygia guttata)</p></td><td colspan=\"1\" rowspan=\"1\" data-text-align=\"center\"><p>322</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Волнистый попугайчик (Melopsittacus undulatus)</p></td><td colspan=\"1\" rowspan=\"1\" data-text-align=\"center\"><p>320</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Розовобрюхий травяной попугайчик (Neopsephotus bourkii)</p></td><td colspan=\"1\" rowspan=\"1\" data-text-align=\"center\"><p>342</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Красный коршун (Milvus milvus)</p></td><td colspan=\"1\" rowspan=\"1\" data-text-align=\"center\"><p>398</p></td></tr><tr><td colspan=\"1\" rowspan=\"1\"><p>Зеленоспинный огненношапочный колибри (Sephanoides sephaniodes)</p></td><td colspan=\"1\" rowspan=\"1\" data-text-align=\"center\"><p>310</p></td></tr></tbody></table><p><strong>Главный барьер для УФ - не роговица, а содержащий пигменты хрусталик.</strong> [21] Именно он решает, сколько ультрафиолета попадет на сетчатку. У птиц хрусталик почти всегда пропускает хоть немного УФ. А вот у многих млекопитающих, рыб и змей он, наоборот, задерживает даже часть синего света.</p><p></p><p>Но важно не только, насколько среда глаза прозрачна. Колбочки, чувствительные к УФ, тоже бывают разными. У одних птиц пик чувствительности находится в пределах 360–373 нм (ближе к УФ), у других - 402–426 нм (уже ближе к фиолетовому).</p><p></p><p>У мелких воробьиных, включая амадин, чувствительность смещена именно в УФ. [18] Это значит, что они видят в более широком спектре, чем другие виды. Поэтому <strong>отсутствие УФ, предположительно, будет влиять на них сильнее</strong>, чем на птиц с более \"фиолетовыми\" рецепторами.</p><p></p><p>Подводя итог: <strong>колбочки определяют, какой УФ птица потенциально может увидеть, среда глаза (главным образом хрусталик) определяют, дойдет ли этот свет до колбочек.</strong> Нет смысла иметь супер-чувствительные рецепторы, если свет до них блокируется.</p>"
+        }
+      ]
+    },
+    {
+      "id": "light-brain-joke",
+      "type": "richText",
+      "html": "<p><em>УФ, поляризация, магнитные поля, способность замечать мерцание на высоких уровнях – представляете, сколько визуальной информации должен обрабатывать птичий мозг? И делает он это очень быстро. Если бы у птиц был большой палец, они бы захватили мир. И были бы мы у них в качестве питомцев.</em></p>"
+    },
+    {
+      "id": "light-final-summary",
+      "type": "message",
+      "variant": "dark",
+      "title": "Главные выводы главы",
+      "collapsible": false,
+      "defaultOpen": false,
+      "content": [
+        {
+          "id": "light-final-summary-legacy-text",
+          "type": "richText",
+          "html": "<ul><li><p>Птицы способны видеть в ближнем УФ-диапазоне (UVA, 320-400 нм) в дополнение к видимому человеком спектру.</p></li><li><p>УФ необходим птицам как часть полноценного восприятия мира.</p></li><li><p>По имеющимся исследованиям птицы предпочитают находиться там, где в освещении присутствует УФ, и без него чувствуют себя хуже.</p></li></ul>"
+        }
+      ]
+    },
+    {
+      "id": "light-outro",
+      "type": "richText",
+      "html": "<p>Теперь вы знаете, что птицам важен не только видимый для нас свет, но и ультрафиолет. В следующей части мы узнаем, какие адаптации они имеют к этому не самому безобидному излучению и попробуем предположить, сколько же именно УФ им требуется.</p>"
+    },
+    {
+      "id": "light-literature",
+      "type": "spoiler",
+      "summary": "📚 Использованная литература",
+      "bodyHtml": "<p>[1] <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://www.cdc.gov/radiation-health/data-research/facts-stats/ultraviolet-radiation.html\">Facts About Ultraviolet Radiation | Radiation and Your Health | CDC</a></p><p></p><p>[2] Martens, M. C., Seebode, C., Lehmann, J., &amp; Emmert, S. (2018). Photocarcinogenesis and Skin Cancer Prevention Strategies: An Update. <em>Anticancer research</em>, <em>38</em>(2), 1153–1158. <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.21873/anticanres.12334\">https://doi.org/10.21873/anticanres.12334</a></p><p></p><p>[3] Karampasi, C. et al. Dermatological effects of acute and long-term UV-C exposure: an in vivo study using a portable mercury lamp. Photochem Photobiol Sci 24, 909–921 (2025). <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.1007/s43630-025-00732-9\">https://doi.org/10.1007/s43630-025-00732-9</a></p><p></p><p>[4] Zawadzka, M. et al. Searching for a UV-filter in the eyes of high-flying birds. Sci Rep 11, 273 (2021). <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.1038/s41598-020-79533-2\">https://doi.org/10.1038/s41598-020-79533-2</a></p><p></p><p>[5] Miyamura, Y. et al. (2011). The deceptive nature of UVA tanning versus the modest protective effects of UVB tanning on human skin. Pigment cell &amp; melanoma research, 24(1), 136–147. <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.1111/j.1755-148X.2010.00764.x\">https://doi.org/10.1111/j.1755-148X.2010.00764.x</a></p><p></p><p>[6] Duarte, I., Rotter, A., Malvestiti, A., &amp; Silva, M. (2009). The role of glass as a barrier against the transmission of ultraviolet radiation: an experimental study. Photodermatology, photoimmunology &amp; photomedicine, 25(4), 181–184. <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.1111/j.1600-0781.2009.00434.x\">https://doi.org/10.1111/j.1600-0781.2009.00434.x</a></p><p></p><p>[7] Goldsmith T. H. (2006). What birds see. Scientific American, 295(1), 68–75. <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.1038/scientificamerican0706-68\">https://doi.org/10.1038/scientificamerican0706-68</a></p><p></p><p>[8] Günther, A. et al. (2021). Double Cones and the Diverse Connectivity of Photoreceptors and Bipolar Cells in an Avian Retina. The Journal of neuroscience : the official journal of the Society for Neuroscience, 41(23), 5015–5028. <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.1523/JNEUROSCI.2495-20.2021\">https://doi.org/10.1523/JNEUROSCI.2495-20.2021</a></p><p></p><p>[9] Toomey, M. B. et al. (2016). Complementary shifts in photoreceptor spectral tuning unlock the full adaptive potential of ultraviolet vision in birds. eLife, 5, e15675. <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.7554/eLife.15675\">https://doi.org/10.7554/eLife.15675</a></p><p></p><p>[10] Zeigler, H. P., &amp; Bischof, H.-J. (Eds.). (1993). Vision, brain, and behavior in birds. The MIT Press.</p><p></p><p>[11] Toomey, M. B., &amp; Corbo, J. C. (2017). Evolution, Development and Function of Vertebrate Cone Oil Droplets. Frontiers in neural circuits, 11, 97. <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.3389/fncir.2017.00097\">https://doi.org/10.3389/fncir.2017.00097</a></p><p></p><p>[12] Bennett, Andrew T. D.; Cuthill, Innes C.; Partridge, Julian C.; Maier, Erhard J.. (1996). Ultraviolet vision and mate choice in zebra finches. , 380(6573), 433–435. doi:10.1038/380433a0</p><p></p><p>[13] Huntet S. et al. (2001) Is the ultraviolet waveband a special communication channel in avian mate choice?. J Exp Biol 15 July 2001; 204 (14): 2499–2507. doi: <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.1242/jeb.204.14.2499\">https://doi.org/10.1242/jeb.204.14.2499</a></p><p></p><p>[14] Pryke S. et al. (2007). The relative role of male vs. female mate choice in maintaining assortative pairing among discrete colour morphs. , 20(4), 1512–1521. doi:10.1111/j.1420-9101.2007.01332.x </p><p></p><p>[15] Rajchard, J.. (2009). Ultraviolet (UV) light perception by birds: a review. Veterinární medicína. 54. 351-359. doi:10.17221/110/2009-VETMED</p><p></p><p>[16] Church, S. et al. (2001) Avian ultraviolet vision and frequency-dependent seed preferences. J Exp Biol; 204 (14): 2491–2498. doi: <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.1242/jeb.204.14.2491\">https://doi.org/10.1242/jeb.204.14.2491</a></p><p></p><p>[17] Lupu, C. et al. (2013). Determination of a Safe and Effective Ultraviolet B Radiant Dose in Budgerigars (Melopsittacus undulatus): A Pilot Study. Journal of Avian Medicine and Surgery, 27(4), 269–279. doi:10.1647/2011-0291 </p><p></p><p>[18] Maddocks, S. et al. (2002). Behavioural and physiological effects of absence of ultraviolet wavelengths on European starlings Sturnus vulgaris. , 33(1), 103–106. doi:10.1034/j.1600-048x.2002.330117.x </p><p></p><p>[19] Maddocks, S. et al. (2001). Behavioural and physiological effects of absence of ultraviolet wavelengths for domestic chicks. Animal Behaviour, 62, 1013-1019. doi: 10.1006/anbe.2001.1842</p><p></p><p>[20] Lind, O. et al. (2014). Ultraviolet vision in birds: the importance of transparent eye media. Proc. R. Soc.; 281 (1774): 20132209. <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.1098/rspb.2013.2209\">https://doi.org/10.1098/rspb.2013.2209</a></p><p></p><p>[21] Olsson, P., Lind, O., Mitkus, M., Delhey, K., &amp; Kelber, A. (2021). Lens and cornea limit UV vision of birds - a phylogenetic perspective. The Journal of experimental biology, 224(20), jeb243129. <a target=\"_blank\" rel=\"noopener noreferrer nofollow\" href=\"https://doi.org/10.1242/jeb.243129\">https://doi.org/10.1242/jeb.243129</a></p>",
+      "defaultOpen": false
+    }
+  ],
+  "tocItems": [
+    {
+      "caption": "1. Каким бывает свет?",
+      "elementId": "many-light-types",
+      "level": 3
+    },
+    {
+      "caption": "Что такое ультрафиолет?",
+      "elementId": "what-is-ultraviolet",
+      "level": 4
+    },
+    {
+      "caption": "Биологическая активность и опасность УФ",
+      "elementId": "uv-biological-activity",
+      "level": 4
+    },
+    {
+      "caption": "УФ и стекло",
+      "elementId": "uv-and-glass",
+      "level": 4
+    },
+    {
+      "caption": "2. Зрение птиц",
+      "elementId": "bird-vision",
+      "level": 3
+    },
+    {
+      "caption": "Четвертая колбочка = новый цвет",
+      "elementId": "fourth-cone",
+      "level": 4
+    },
+    {
+      "caption": "Встроенные светофильтры",
+      "elementId": "built-in-filters",
+      "level": 4
+    },
+    {
+      "caption": "Не просто цвет",
+      "elementId": "more-than-color",
+      "level": 4
+    }
+  ],
+  "readingTimeMinutes": 12,
+  "contentType": "article",
+  "tags": [
+    "содержание"
+  ],
+  "redirectFrom": []
+}

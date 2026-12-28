@@ -14,6 +14,7 @@ import { CellSelection } from "@tiptap/pm/tables";
 import { TextSelection } from "@tiptap/pm/state";
 import CodeBlockLowlight from "@tiptap/extension-code-block-lowlight";
 import Placeholder from "@tiptap/extension-placeholder";
+import Superscript from "@tiptap/extension-superscript";
 import { common, createLowlight } from "lowlight";
 import {
     Bold,
@@ -463,7 +464,6 @@ function createEmptyMessageBlock(): EditableArticleMessageBlock {
         type: "message",
         variant: "info",
         title: "",
-        bodyHtml: "",
         collapsible: false,
         defaultOpen: false,
         content: [textBlock],
@@ -604,6 +604,7 @@ function RichTextEditor({ value, placeholder, onChange }: RichTextEditorProps) {
             Placeholder.configure({
                 placeholder: placeholder ?? "Начните писать...",
             }),
+            Superscript,
         ],
         content: value,
         onSelectionUpdate: ({ editor: currentEditor }) => {
@@ -695,6 +696,25 @@ function RichTextEditor({ value, placeholder, onChange }: RichTextEditorProps) {
         editor.chain().focus().setCellAttribute("textAlign", textAlign).run();
     };
 
+    const mergeOrSplitCells = () => {
+        const currentSelection = editor.state.selection;
+        const savedSelection = selectedTableCellsRef.current;
+
+        if (currentSelection instanceof CellSelection || savedSelection) {
+            const cellSelection = currentSelection instanceof CellSelection
+                ? currentSelection
+                : CellSelection.create(editor.state.doc, savedSelection!.anchor, savedSelection!.head);
+
+            editor.view.dispatch(editor.state.tr.setSelection(cellSelection));
+
+            editor.chain().focus().mergeOrSplit().run();
+            return;
+        }
+
+        // Если ячейки не выделены, команда просто ничего не сделает (или разделит одну выделенную ячейку)
+        editor.chain().focus().mergeOrSplit().run();
+    };
+
     const toggleDisplayHeading = (level: 1 | 2 | 3) => {
         const isActive = editor.isActive("displayHeading", { level });
         const chain = editor.chain().focus().unsetMark("displayHeading");
@@ -712,6 +732,7 @@ function RichTextEditor({ value, placeholder, onChange }: RichTextEditorProps) {
         { label: "Удалить таблицу", action: () => editor.chain().focus().deleteTable().run() },
         { label: "Текст слева", action: () => setCellAlignment("left") },
         { label: "Текст по центру", action: () => setCellAlignment("center") },
+        { label: "Объединить/разделить", action: mergeOrSplitCells },
     ];
 
     return (
@@ -728,6 +749,15 @@ function RichTextEditor({ value, placeholder, onChange }: RichTextEditorProps) {
                 </button>
                 <button type="button" className={`button is-small ${editor.isActive("underline") ? "is-link" : "is-light"}`} onClick={() => editor.chain().focus().toggleUnderline().run()} aria-label="Подчёркнутый текст" title="Подчёркнутый текст">
                     <Underline size={16} />
+                </button>
+                <button
+                    type="button"
+                    className={`button is-small ${editor.isActive("superscript") ? "is-link" : "is-light"}`}
+                    onClick={() => editor.chain().focus().toggleSuperscript().run()}
+                    aria-label="Надстрочный текст"
+                    title="Надстрочный текст (Ctrl + .)"
+                >
+                    X²
                 </button>
                 {([1, 2, 3] as const).map(level => (
                     <button
@@ -800,6 +830,7 @@ function InlineTextEditor({ value, onChange, defaultItalic = false }: { value: s
                 },
             }),
             CaptionNormal,
+            Superscript,
         ],
         content: value || "<p></p>",
         immediatelyRender: false,
@@ -861,6 +892,15 @@ function InlineTextEditor({ value, onChange, defaultItalic = false }: { value: s
                 <button type="button" className={`button is-small ${(defaultItalic ? !editor.isActive("captionNormal") : editor.isActive("italic")) ? "is-link" : "is-light"}`} onClick={toggleItalic} title="Курсив" aria-label="Курсив"><Italic size={15} /></button>
                 <button type="button" className={`button is-small ${editor.isActive("strike") ? "is-link" : "is-light"}`} onClick={() => editor.chain().focus().toggleStrike().run()} title="Зачёркнуто" aria-label="Зачёркнуто"><Strikethrough size={15} /></button>
                 <button type="button" className={`button is-small ${editor.isActive("underline") ? "is-link" : "is-light"}`} onClick={() => editor.chain().focus().toggleUnderline().run()} title="Подчёркнуто" aria-label="Подчёркнуто"><Underline size={15} /></button>
+                <button
+                    type="button"
+                    className={`button is-small ${editor.isActive("superscript") ? "is-link" : "is-light"}`}
+                    onClick={() => editor.chain().focus().toggleSuperscript().run()}
+                    title="Надстрочный текст"
+                    aria-label="Надстрочный текст"
+                >
+                    X²
+                </button>
                 <button type="button" className={`button is-small ${editor.isActive("link") ? "is-link" : "is-light"}`} onClick={toggleLink} title="Добавить или изменить ссылку" aria-label="Добавить или изменить ссылку"><Link2 size={15} /></button>
             </div>
             <EditorContent editor={editor} />
@@ -917,7 +957,7 @@ function NestedVideoEditor({
                 <div className="column is-full">
                     <label className="label">{video.kind === "file" ? "Путь к видеофайлу" : "Ссылка на видео"}</label>
                     <div className="field is-grouped"><p className="control is-expanded"><input className="input" value={video.src} onChange={event => onChange({ ...video, src: event.target.value })} /></p>
-                    {video.kind === "file" ? <p className="control"><button type="button" className="button is-light" onClick={uploadVideo}><Video size={16} /><span>Загрузить</span></button></p> : null}</div>
+                        {video.kind === "file" ? <p className="control"><button type="button" className="button is-light" onClick={uploadVideo}><Video size={16} /><span>Загрузить</span></button></p> : null}</div>
                 </div>
                 <div className="column is-full"><label className="label">Подпись</label><InlineTextEditor value={video.caption} onChange={caption => onChange({ ...video, caption })} defaultItalic /></div>
                 <div className="column is-half"><label className="label">Название для доступности</label><input className="input" value={video.title ?? ""} onChange={event => onChange({ ...video, title: event.target.value })} /></div>
@@ -2057,7 +2097,14 @@ export default function ArticleStudio({ notes }: { notes: EmbeddedNoteSummary[] 
         try {
             const safeSlug = normalizedSlug;
             await assertContentSlugAvailable(repoRoot, collectionName, safeSlug, articleId);
-            const now = new Date().toISOString();
+            let nowDate = new Date();
+            const parsedPublishDate = new Date(`${publishDate}T12:00:00`);
+
+            if (parsedPublishDate > nowDate) {
+                nowDate = new Date(parsedPublishDate.getTime() + 60 * 60 * 1000);
+            }
+
+            const now = nowDate.toISOString();
             const isConvertingNote = contentType === "article" && openedSource?.collectionName === "notes";
             const sourceNotePath = isConvertingNote ? `/notes/${openedSource.slug}` : null;
             const nextRedirectFrom = sourceNotePath
@@ -2071,7 +2118,7 @@ export default function ArticleStudio({ notes }: { notes: EmbeddedNoteSummary[] 
                 title: title.trim(),
                 description: description.trim(),
                 coverUrl: coverUrl.trim(),
-                publishDate: new Date(`${publishDate}T12:00:00`).toISOString(),
+                publishDate: parsedPublishDate.toISOString(),
                 updatedAt: now,
                 status: "published",
                 blocks: normalizedBlocks,
@@ -2250,20 +2297,20 @@ export default function ArticleStudio({ notes }: { notes: EmbeddedNoteSummary[] 
                     </div>
 
                     <div className="field">
-                            <label className="label">Адрес {contentLabelGenitive} (slug)</label>
-                            <div className="control">
-                                <input
-                                    className={`input ${slug && !isSlugValid ? "is-danger" : ""}`}
-                                    value={slug}
-                                    onChange={event => setSlug(event.target.value)}
-                                    placeholder="my-article"
-                                    pattern="[a-z0-9]+(?:-[a-z0-9]+)*"
-                                    aria-describedby="slug-help"
-                                />
-                            </div>
-                            <p id="slug-help" className={`help ${slug && !isSlugValid ? "is-danger" : ""}`}>
-                                Постоянное имя файла, часть URL и папка медиа: английские слова строчными буквами через дефис. Заполните до загрузки картинок.
-                            </p>
+                        <label className="label">Адрес {contentLabelGenitive} (slug)</label>
+                        <div className="control">
+                            <input
+                                className={`input ${slug && !isSlugValid ? "is-danger" : ""}`}
+                                value={slug}
+                                onChange={event => setSlug(event.target.value)}
+                                placeholder="my-article"
+                                pattern="[a-z0-9]+(?:-[a-z0-9]+)*"
+                                aria-describedby="slug-help"
+                            />
+                        </div>
+                        <p id="slug-help" className={`help ${slug && !isSlugValid ? "is-danger" : ""}`}>
+                            Постоянное имя файла, часть URL и папка медиа: английские слова строчными буквами через дефис. Заполните до загрузки картинок.
+                        </p>
                     </div>
 
                     <div className="field article-studio__publish-date">

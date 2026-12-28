@@ -213,7 +213,6 @@
       "type": "message",
       "variant": "danger",
       "title": "Будьте осторожны с веревками!",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -245,7 +244,6 @@
       "type": "message",
       "variant": "info",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -267,7 +265,6 @@
       "type": "message",
       "variant": "dark",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -464,7 +461,6 @@
       "type": "message",
       "variant": "danger",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [
@@ -560,7 +556,6 @@
       "type": "message",
       "variant": "success",
       "title": "",
-      "bodyHtml": "",
       "collapsible": false,
       "defaultOpen": false,
       "content": [

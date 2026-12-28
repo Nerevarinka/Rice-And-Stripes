@@ -95,7 +95,7 @@ export type EditableArticleMessageBlock = {
     /** @deprecated New message blocks store ordered text and media in content. */
     media?: EditableArticleMessageMedia[];
     /** @deprecated New message blocks store text fragments in content. */
-    bodyHtml: string;
+    bodyHtml?: string;
     /** @deprecated Older drafts stored nested videos separately. */
     videos?: EditableArticleVideoBlock[];
 };
